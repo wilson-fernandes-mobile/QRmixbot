@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecionando...</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #fff;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+<div>
+  <h2>Redirecionando...</h2>
+  <p>Você será levado para a loja do app 🚀</p>
+</div>
+
+<script>
+  const userAgent = navigator.userAgent || navigator.vendor;
+
+  if (/android/i.test(userAgent)) {
+    window.location.href = "https://play.google.com/store/apps/details?id=com.behringer.android.control.app.m32q";
+  } else if (/iPad|iPhone|iPod/.test(userAgent)) {
+    window.location.href = "https://apps.apple.com/br/app/mixbot/id6755364025";
+  } else {
+    window.location.href = "https://apps.apple.com/br/app/mixbot/id6755364025";
+  }
+</script>
+
+</body>
+</html>
