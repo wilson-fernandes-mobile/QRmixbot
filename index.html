@@ -5,6 +5,9 @@
   <title>Redirecionando...</title>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+  <!-- Fallback universal -->
+  <meta http-equiv="refresh" content="2; url=https://apps.apple.com/br/app/mixbot/id6755364025">
+
   <style>
     body {
       display: flex;
@@ -22,7 +25,17 @@
 
 <div>
   <h2>Redirecionando...</h2>
-  <p>Você será levado para a loja do app 🚀</p>
+  <p>Se não abrir automaticamente, escolha abaixo 👇</p>
+
+  <p>
+    <a href="https://play.google.com/store/apps/details?id=com.behringer.android.control.app.m32q">
+      Android
+    </a>
+    <br><br>
+    <a href="https://apps.apple.com/br/app/mixbot/id6755364025">
+      iPhone
+    </a>
+  </p>
 </div>
 
 <script>
@@ -31,8 +44,6 @@
   if (/android/i.test(userAgent)) {
     window.location.href = "https://play.google.com/store/apps/details?id=com.behringer.android.control.app.m32q";
   } else if (/iPad|iPhone|iPod/.test(userAgent)) {
-    window.location.href = "https://apps.apple.com/br/app/mixbot/id6755364025";
-  } else {
     window.location.href = "https://apps.apple.com/br/app/mixbot/id6755364025";
   }
 </script>
